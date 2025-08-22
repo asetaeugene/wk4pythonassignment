@@ -1,0 +1,4 @@
+Hello world.
+This is a test.
+Line with trailing spaces.
+My name is Eugene.
